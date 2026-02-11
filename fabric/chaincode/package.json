@@ -1,0 +1,19 @@
+{
+  "name": "asset-transfer-chaincode",
+  "version": "1.0.0",
+  "description": "Asset Transfer Chaincode for Hyperledger Fabric - Mini Project",
+  "main": "assetTransfer.js",
+  "scripts": {
+    "start": "fabric-chaincode-node start",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "author": "Student",
+  "license": "MIT",
+  "dependencies": {
+    "fabric-contract-api": "^2.5.0",
+    "fabric-shim": "^2.5.0"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

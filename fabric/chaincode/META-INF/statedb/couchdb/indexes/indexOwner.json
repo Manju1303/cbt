@@ -1,0 +1,14 @@
+{
+    "indexes": {
+        "indexOwner": {
+            "fields": [
+                "Owner"
+            ]
+        },
+        "indexValue": {
+            "fields": [
+                "Value"
+            ]
+        }
+    }
+}
